@@ -1,0 +1,16 @@
+﻿using EduPlatform.Infrastructure;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace EduPlatform.Application.Interfaces.Repositories
+{
+    public interface IRoleRepository
+    {
+        Task<Role?> GetByNameAsync(string roleName);
+
+        Task<bool> ExistsByNameAsync(string roleName);
+    }
+}
